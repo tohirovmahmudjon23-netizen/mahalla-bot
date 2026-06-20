@@ -1,0 +1,24 @@
+{
+  "name": "mahalla-ijro-bot",
+  "version": "1.1.0",
+  "description": "Telegram bot - Excel dan mahalla.ijro.uz ga avtomatik yuklash",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "nodemon src/bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "xlsx": "^0.18.5",
+    "puppeteer": "^21.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "socks-proxy-agent": "^8.0.2",
+    "https-proxy-agent": "^7.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
